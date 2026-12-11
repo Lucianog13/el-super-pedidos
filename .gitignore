@@ -1,0 +1,3 @@
+# Archivos que NO se suben al repo (solo local)
+MEMORY.md
+.env
